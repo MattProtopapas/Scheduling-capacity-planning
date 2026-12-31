@@ -50,7 +50,8 @@ Three scripts, run in order, each consuming the previous one's output:
    - **Rule Comparison** — the six rules ranked, best one highlighted
    - **Best Schedule** — job-by-job machine, start/end time, wait and lateness (late jobs highlighted)
    - **Machine Summary** — busy hours, idle hours and utilization per machine
-   - **Capacity Plan** — lateness and utilization as you add or remove machines
+   - **Capacity Plan** — lateness and utilization as you add or remove machines, always under the rule that
+     won at your current machine count (another rule may do better at a different count)
    - **Weekly Load** — work released each week vs. capacity (weeks over 100% are flagged)
    - **Gantt** — the best schedule as a chart, late jobs in red
 
